@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+local-data/
+*.h5
+*.hdf5
+*.npz
+*.sqlite*
+.env
+
