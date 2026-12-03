@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "title": "PRIME: Source Code for Privacy-Preserving Mobile Crowdsensing",
+  "version": "1.0.0",
+  "description": "Source code and reproduction scripts for the PRIME framework for privacy-preserving mobile crowdsensing. This release includes worker recruitment, one-shot field reconstruction, and encrypted delivery.",
+  "creators": [
+    {
+      "name": "cxcccccjc"
+    }
+  ],
+  "license": "notspecified",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/cxcccccjc/PRIME-code",
+      "relation": "isVersionOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/cxcccccjc/PRIME-code/tree/v1.0.0",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}
